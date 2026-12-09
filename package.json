@@ -1,0 +1,26 @@
+{
+  "name": "grocery-store-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n api,web -c green,blue \"npm:server\" \"npm:client\"",
+    "client": "vite --host",
+    "server": "node --watch server/index.js",
+    "build": "vite build",
+    "start": "vite build && node server/index.js",
+    "reset-db": "node server/reset.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "12.11.1",
+    "express": "4.22.3",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "7.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "concurrently": "9.2.5",
+    "vite": "6.4.6"
+  }
+}

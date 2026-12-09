@@ -1,0 +1,5 @@
+node_modules
+dist
+server/grocery.db
+server/grocery.db-*
+.DS_Store
