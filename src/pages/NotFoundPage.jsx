@@ -6,7 +6,6 @@ export default function NotFoundPage() {
     <div className="page">
       <TopBar title="Not found" />
       <EmptyState
-        emoji="🔍"
         title="Page not found"
         text="We could not find the page you were looking for."
         linkText="Back to home"

@@ -22,7 +22,7 @@ export default function HomePage() {
   return (
     <div className="page home-page">
       <header className="home-header">
-        <p className="home-store-name">🛒 {STORE.name}</p>
+        <p className="home-store-name">{STORE.name}</p>
         <h1>Hello! What do you need today?</h1>
         <p className="home-tagline">{STORE.tagline}</p>
         <div className="home-actions">
@@ -64,11 +64,11 @@ export default function HomePage() {
           <section className="section">
             <div className="info-card">
               <div>
-                <strong>🛍️ Free pickup</strong>
+                <strong>Free pickup</strong>
                 <p className="muted small">Ready in about 30 minutes</p>
               </div>
               <div>
-                <strong>🚚 Delivery {formatPrice(DELIVERY_FEE_CENTS)}</strong>
+                <strong>Delivery {formatPrice(DELIVERY_FEE_CENTS)}</strong>
                 <p className="muted small">In the neighbourhood</p>
               </div>
             </div>

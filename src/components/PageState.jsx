@@ -12,7 +12,6 @@ export function Loading({ text = 'Loading…' }) {
 export function ErrorMessage({ error, onRetry }) {
   return (
     <div className="page-state">
-      <div className="page-state-emoji" aria-hidden="true">😕</div>
       <p>{error?.message || 'Something went wrong.'}</p>
       {onRetry && (
         <button type="button" className="button button-outline" onClick={onRetry}>
@@ -23,10 +22,9 @@ export function ErrorMessage({ error, onRetry }) {
   );
 }
 
-export function EmptyState({ emoji, title, text, linkTo = '/', linkText = 'Start shopping' }) {
+export function EmptyState({ title, text, linkTo = '/', linkText = 'Start shopping' }) {
   return (
     <div className="page-state">
-      <div className="page-state-emoji" aria-hidden="true">{emoji}</div>
       <h2>{title}</h2>
       <p className="muted">{text}</p>
       <Link to={linkTo} className="button">

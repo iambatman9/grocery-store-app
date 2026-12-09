@@ -76,8 +76,8 @@ export default function CheckoutPage() {
           <h2>How do you want your order?</h2>
           <div className="toggle-group" role="radiogroup" aria-label="Order type">
             {[
-              { value: 'pickup', label: '🛍️ Pickup', hint: 'Free' },
-              { value: 'delivery', label: '🚚 Delivery', hint: formatPrice(DELIVERY_FEE_CENTS) },
+              { value: 'pickup', label: 'Pickup', hint: 'Free' },
+              { value: 'delivery', label: 'Delivery', hint: formatPrice(DELIVERY_FEE_CENTS) },
             ].map((option) => (
               <label
                 key={option.value}

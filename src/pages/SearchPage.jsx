@@ -16,7 +16,6 @@ function Results({ query }) {
   if (products.length === 0) {
     return (
       <div className="page-state">
-        <div className="page-state-emoji" aria-hidden="true">🔍</div>
         <p className="muted">No products match “{query}”.</p>
       </div>
     );

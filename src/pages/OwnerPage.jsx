@@ -31,7 +31,6 @@ function OwnerLogin({ onLogin }) {
 
   return (
     <form className="card owner-login" onSubmit={handleSubmit}>
-      <div className="page-state-emoji" aria-hidden="true">🔒</div>
       <h2>Store owner login</h2>
       <p className="muted small">Enter the store PIN to see and manage orders.</p>
       <label className="field">
@@ -60,7 +59,7 @@ function OwnerOrderCard({ order, onStatusChange, saving }) {
         <StatusBadge status={order.status} />
       </div>
       <p className="muted small">
-        {formatDateTime(order.created_at)} · {order.order_type === 'delivery' ? '🚚 Delivery' : '🛍️ Pickup'}
+        {formatDateTime(order.created_at)} · {order.order_type === 'delivery' ? 'Delivery' : 'Pickup'}
       </p>
 
       <div className="owner-customer">
@@ -79,7 +78,7 @@ function OwnerOrderCard({ order, onStatusChange, saving }) {
           </li>
         ))}
       </ul>
-      {order.note && <p className="order-note">📝 {order.note}</p>}
+      {order.note && <p className="order-note">Note: {order.note}</p>}
 
       <div className="summary-row summary-total">
         <span>Total</span>
@@ -162,7 +161,6 @@ function OwnerOrders({ pin, onLogout }) {
 
       {orders && !loading && visibleOrders.length === 0 && (
         <div className="page-state">
-          <div className="page-state-emoji" aria-hidden="true">📭</div>
           <p className="muted">No orders here right now.</p>
         </div>
       )}

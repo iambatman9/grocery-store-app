@@ -49,7 +49,7 @@ export default function OrderStatusPage() {
         <>
           {justPlaced && (
             <div className="alert alert-success">
-              <strong>Thank you, {order.customer_name.split(' ')[0]}! 🎉</strong>
+              <strong>Thank you, {order.customer_name.split(' ')[0]}!</strong>
               <span>Your order was sent to the store.</span>
             </div>
           )}
@@ -66,7 +66,7 @@ export default function OrderStatusPage() {
             </div>
             <div className="summary-row">
               <span className="muted">Type</span>
-              <span>{order.order_type === 'delivery' ? '🚚 Delivery' : '🛍️ Pickup'}</span>
+              <span>{order.order_type === 'delivery' ? 'Delivery' : 'Pickup'}</span>
             </div>
             <div className="summary-row">
               <span className="muted">Name</span>
@@ -99,7 +99,7 @@ export default function OrderStatusPage() {
               <span>Total</span>
               <strong>{formatPrice(order.total_cents)}</strong>
             </div>
-            {order.note && <p className="order-note">📝 {order.note}</p>}
+            {order.note && <p className="order-note">Note: {order.note}</p>}
           </section>
 
           {reorderError && <p className="alert alert-error">{reorderError}</p>}

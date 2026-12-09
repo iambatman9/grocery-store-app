@@ -21,7 +21,6 @@ export default function FavouritesPage() {
 
       {products && !loading && products.length === 0 && (
         <EmptyState
-          emoji="🤍"
           title="No favourites yet"
           text="Tap the heart on a product to save it here for next time."
         />

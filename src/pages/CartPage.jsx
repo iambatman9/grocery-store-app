@@ -15,7 +15,6 @@ export default function CartPage() {
       <div className="page">
         <TopBar title="My cart" showBack={false} />
         <EmptyState
-          emoji="🧺"
           title="Your cart is empty"
           text="Add some groceries and they will show up here."
         />

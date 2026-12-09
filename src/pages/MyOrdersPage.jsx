@@ -25,7 +25,6 @@ export default function MyOrdersPage() {
 
       {orders && !loading && orders.length === 0 && (
         <EmptyState
-          emoji="🧾"
           title="No orders yet"
           text="When you place an order, you can follow its status here."
         />
